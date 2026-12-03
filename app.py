@@ -1,3 +1,5 @@
+"""Streamlit web app for predicting employee salary levels."""
+
 import streamlit as st
 import joblib
 
