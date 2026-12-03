@@ -1,3 +1,5 @@
+"""Train and serialize the employee salary prediction model."""
+
 import pandas as pd
 from sklearn.linear_model import LinearRegression
 import joblib
