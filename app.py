@@ -157,5 +157,5 @@ with evidence:
     )
 st.divider()
 st.caption(
-    "John Annish Colin  ·  [Source code](https://github.com/JohnAnnish/employee-salary-predictor)  ·  [Becker & Kohavi, UCI Adult (CC BY 4.0)](https://doi.org/10.24432/C5XW20)"
+    "John Annish Colin  ·  [Source code](https://github.com/JohnAnnish/census-income-classification)  ·  [Becker & Kohavi, UCI Adult (CC BY 4.0)](https://doi.org/10.24432/C5XW20)"
 )

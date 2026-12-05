@@ -1,6 +1,6 @@
-# Employee Salary Predictor
+# Census Income Classification
 
-[![Pipeline](https://github.com/JohnAnnish/employee-salary-predictor/actions/workflows/ci.yml/badge.svg)](https://github.com/JohnAnnish/employee-salary-predictor/actions/workflows/ci.yml) · [Evaluation report](reports/metrics.json) · [Training code](train_model.py) · [Streamlit app](app.py)
+[![Pipeline](https://github.com/JohnAnnish/census-income-classification/actions/workflows/ci.yml/badge.svg)](https://github.com/JohnAnnish/census-income-classification/actions/workflows/ci.yml) · [Evaluation report](reports/metrics.json) · [Training code](train_model.py) · [Streamlit app](app.py)
 
 Can five census fields help identify records with annual income above **US$50,000**? This project compares classifiers on the 1994 UCI Adult dataset and lets you explore their errors in Streamlit.
 
@@ -13,8 +13,8 @@ The selected gradient boosting model achieved **0.836 ROC AUC** and **0.611 aver
 Use Python 3.11. The repository includes the checksum-verified public UCI archive so the demo can run offline after installation.
 
 ```bash
-git clone https://github.com/JohnAnnish/employee-salary-predictor.git
-cd employee-salary-predictor
+git clone https://github.com/JohnAnnish/census-income-classification.git
+cd census-income-classification
 python -m venv .venv
 ```
 
